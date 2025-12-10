@@ -1,0 +1,25 @@
+# Logs
+logs/
+*.log
+
+# Dependencias
+node_modules/
+
+# Base de datos local (puedes decidir si excluirla o no)
+# server/db/*.db
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+# Variables de entorno
+.env
+.env.local
+.env.production
+
+# Archivos de IDE
+.vscode/
+.idea/
+
+# Build local (se genera en el VPS)
+# dist/
